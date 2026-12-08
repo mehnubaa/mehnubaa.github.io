@@ -232,3 +232,11 @@ footer a:hover{text-decoration:underline}
 .cs-out p{margin:0;font-weight:600;line-height:1.5}
 @media(max-width:900px){.cs-index{grid-template-columns:repeat(2,minmax(0,1fr))}.cs-res{grid-template-columns:1fr}}
 @media(max-width:620px){.cs-top{flex-direction:column}.cs-time{text-align:left}.cs-stats{grid-template-columns:1fr}.cs-step{grid-template-columns:1fr;gap:4px}.cs-num{font-size:2.6rem}}
+/* centred section heads */
+.head{margin-left:auto;margin-right:auto;text-align:center;align-items:center}
+.head .lead{margin-left:auto;margin-right:auto}
+.tools{justify-content:center}
+.terms-head .ctas{justify-content:center}
+.bcat>h3{text-align:center}
+.wrap>p.small.muted,.wrap>p.small,.band .wrap>p.muted{text-align:center}
+.note{text-align:center}
